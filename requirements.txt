@@ -1,0 +1,11 @@
+# SpaceSense - Zero External Dependencies
+
+Python >= 3.8 required.
+
+This project uses only the Python standard library.
+No additional packages need to be installed.
+
+## Python Version
+
+- Python 3.8+
+- Tested on: 3.8, 3.9, 3.10, 3.11, 3.12
